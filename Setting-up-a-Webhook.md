@@ -1,6 +1,3 @@
-Setting up a Webhook
-==================
-
 You can set up a webhook for so that each time a contributor opens or reopens a pull request on your repository/fork, a bot may comment a live version of the contributor's site on the pull request.
 
 ## Add webhook
